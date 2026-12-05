@@ -1,0 +1,24 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/users/add",
+  "params": null,
+  "body": {
+    "firstName": "杨",
+    "lastName": "赵",
+    "age": 35,
+    "gender": "male",
+    "email": "yong28@example.net",
+    "phone": "15084214172",
+    "username": "shenfang",
+    "password": "jDn!@e1%m3An",
+    "birthDate": "1993-07-29",
+    "bloodGroup": "B+",
+    "height": 151.11,
+    "weight": 95.51,
+    "eyeColor": "Blue"
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTY0MzExNzcsImV4cCI6MTc5NjQzMjk3N30.Fg1TTZQfk7RcRvbgxvo1imNeFsFuf5QBsXBpyhvbhE8"
+  }
+}

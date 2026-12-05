@@ -1,0 +1,57 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Sat, 05 Dec 2026 00:39:38 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "615",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"267-pfbK0NU1efyOfHYTgwKjE9F+eYo\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "75",
+    "x-ratelimit-reset": "1796431181",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=cpoko90XgKoCQriCjZlolxQJlpwDUwFXcMFEi2%2BsuxpygQYadrZL5UV%2Bf1L0M1D%2FIeqMKxJSuxN91aTdpONk6oE2uLoJbOXUFpjBi5ECmJZWCJK%2FqbqXYygoBKoiTK1I\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a64efeaf09e32b83-LAX"
+  },
+  "body": {
+    "id": 209,
+    "products": [
+      {
+        "id": 20,
+        "title": "Cooking Oil",
+        "price": 4.99,
+        "quantity": 10,
+        "total": 49.900000000000006,
+        "discountPercentage": 9.33,
+        "discountedPrice": 45,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/thumbnail.webp"
+      },
+      {
+        "id": 15,
+        "title": "Wooden Bathroom Sink With Mirror",
+        "price": 799.99,
+        "quantity": 3,
+        "total": 2399.9700000000003,
+        "discountPercentage": 8.8,
+        "discountedPrice": 2189,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/thumbnail.webp"
+      }
+    ],
+    "total": 2449.8700000000003,
+    "discountedTotal": 2234,
+    "userId": 1,
+    "totalProducts": 2,
+    "totalQuantity": 13
+  },
+  "elapsed_ms": 84.878
+}

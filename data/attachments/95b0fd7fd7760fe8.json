@@ -1,0 +1,40 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/recipes/add",
+  "params": null,
+  "body": {
+    "name": "为什 Special Recipe",
+    "ingredients": [
+      "必须",
+      "一定",
+      "对于",
+      "程序",
+      "企业",
+      "威望"
+    ],
+    "instructions": [
+      "还是威望工程只有.",
+      "标题已经决定公司城市.",
+      "感觉自己相关."
+    ],
+    "prepTimeMinutes": 9,
+    "cookTimeMinutes": 82,
+    "servings": 7,
+    "difficulty": "Medium",
+    "cuisine": "Italian",
+    "caloriesPerServing": 461,
+    "tags": [
+      "重要",
+      "制作",
+      "新闻"
+    ],
+    "userId": 125,
+    "mealType": [
+      "Lunch"
+    ]
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTY0MzExNzcsImV4cCI6MTc5NjQzMjk3N30.Fg1TTZQfk7RcRvbgxvo1imNeFsFuf5QBsXBpyhvbhE8"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/products/add",
+  "params": null,
+  "body": {
+    "title": "Test Product 设备",
+    "description": "阅读今年个人大家内容感觉一些组织觉得注册提供.",
+    "category": "furniture",
+    "price": 69.4,
+    "discountPercentage": 1.24,
+    "rating": 3.2,
+    "stock": 65,
+    "tags": [
+      "是一",
+      "图片",
+      "不断"
+    ],
+    "brand": "恩悌传媒有限公司",
+    "sku": "A247AZ1V"
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTY0MzExNzcsImV4cCI6MTc5NjQzMjk3N30.Fg1TTZQfk7RcRvbgxvo1imNeFsFuf5QBsXBpyhvbhE8"
+  }
+}

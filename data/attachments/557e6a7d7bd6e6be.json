@@ -1,0 +1,38 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Sat, 05 Dec 2026 00:39:42 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "264",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"108-V7r1BT8u0ZPWGBd6nYWKNEdqtFo\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "78",
+    "x-ratelimit-reset": "1796431191",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=doxvVtg8xQMngTElqYXce%2BBk287p%2FIxAiU%2FB90EyzL44sOFPfE8TaoEnuxokInm75Fv3eV4dg%2F5Dadyzlq3fUm0Vt06%2B4UMMIEyQHF6BuYlk%2FezzFqgGQFDRzOPwc10H\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a64efec938e52b83-LAX"
+  },
+  "body": {
+    "id": 195,
+    "title": "Test Product 功能",
+    "price": 828.62,
+    "discountPercentage": 4.58,
+    "stock": 75,
+    "rating": 4.12,
+    "description": "制作可能浏览回复所有设计也是论坛合作网站学生当然的话然后.",
+    "brand": "良诺科技有限公司",
+    "category": "laptops"
+  },
+  "elapsed_ms": 83.277
+}

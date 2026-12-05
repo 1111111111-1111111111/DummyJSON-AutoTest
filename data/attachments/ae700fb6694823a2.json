@@ -1,0 +1,77 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Sat, 05 Dec 2026 00:39:37 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "etag": "W/\"40f-bVAfmMhrwM6bel6urSvO9SkFjAM\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "82",
+    "x-ratelimit-reset": "1796431181",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=tT047cNUDv5XUaRJavB8kEXG4iQWlbIKN7j%2Bl79OYSFXk3VNZAPtLFOxaYm245sge1EEEgONq9BCwbxGc8eWBVOxId2vOwc5l0NRV1R5h6qJ47%2FVSjun5cRmn3glAWgb\"}]}",
+    "Server": "cloudflare",
+    "CF-RAY": "a64efeaaef872b83-LAX"
+  },
+  "body": {
+    "id": 209,
+    "products": [
+      {
+        "id": 112,
+        "title": "TV Studio Camera Pedestal",
+        "price": 499.99,
+        "quantity": 10,
+        "total": 4999.9,
+        "discountPercentage": 8.31,
+        "discountedPrice": 4584,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/thumbnail.webp"
+      },
+      {
+        "id": 147,
+        "title": "Football",
+        "price": 17.99,
+        "quantity": 4,
+        "total": 71.96,
+        "discountPercentage": 5.15,
+        "discountedPrice": 68,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/sports-accessories/football/thumbnail.webp"
+      },
+      {
+        "id": 188,
+        "title": "Pampi Shoes",
+        "price": 29.99,
+        "quantity": 1,
+        "total": 29.99,
+        "discountPercentage": 14.14,
+        "discountedPrice": 26,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/thumbnail.webp"
+      },
+      {
+        "id": 145,
+        "title": "Cricket Wicket",
+        "price": 29.99,
+        "quantity": 5,
+        "total": 149.95,
+        "discountPercentage": 16.93,
+        "discountedPrice": 125,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/thumbnail.webp"
+      }
+    ],
+    "total": 5251.799999999999,
+    "discountedTotal": 4803,
+    "userId": 1,
+    "totalProducts": 4,
+    "totalQuantity": 20
+  },
+  "elapsed_ms": 82.985
+}

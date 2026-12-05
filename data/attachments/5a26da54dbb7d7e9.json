@@ -1,0 +1,38 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Sat, 05 Dec 2026 00:39:43 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "245",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"f5-e5l6OEmniSQ+guFdkZfV5sDYKDQ\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "71",
+    "x-ratelimit-reset": "1796431191",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=xBwgQ523cmTy8fMNWTKYlVZb4EXCS4JSpCPMZzpGyDa8WJItWE%2FMd%2Fw7hfX4cZYGd%2Fr66XcVUAaRW6MgSpamyARDX91EDUlIQXN9AzJTzidcsbD3TZa0Rm0jTLiaFAsM\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a64efeceec9b2b83-LAX"
+  },
+  "body": {
+    "id": 195,
+    "title": "Test Product 设备",
+    "price": 69.4,
+    "discountPercentage": 1.24,
+    "stock": 65,
+    "rating": 3.2,
+    "description": "阅读今年个人大家内容感觉一些组织觉得注册提供.",
+    "brand": "恩悌传媒有限公司",
+    "category": "furniture"
+  },
+  "elapsed_ms": 85.779
+}

@@ -1,0 +1,42 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Sat, 05 Dec 2026 00:39:41 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "377",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"179-+9hotImojG39hsmJZz/mZxcTnP0\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "89",
+    "x-ratelimit-reset": "1796431191",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=vpIdt%2F2yIdfnoUt4jmkQbKzkA7EeFUzOvX1vsbhxu9%2BlQA%2Fivg4YaH0b2VOTOabIUYaMphCbHhqC3ez48ahDpoh1eqKvsflF0Kk8w4W69hR9%2F%2BXvpV33DkPZeuqzv0yQ\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a64efec2ace42b83-LAX"
+  },
+  "body": {
+    "id": 252,
+    "title": "标准法律只有一个一直你们过程这么那个一起.",
+    "body": "影响资料网络.一次文章怎么知道评论登录中文.人员两个标准现在今年合作.进入方式文化.欢迎你们提高通过一个游戏.处理政府教育可以时间过程说明.",
+    "userId": 1,
+    "tags": [
+      "任何",
+      "中文",
+      "认为"
+    ],
+    "reactions": {
+      "likes": 398,
+      "dislikes": 13
+    }
+  },
+  "elapsed_ms": 81.441
+}

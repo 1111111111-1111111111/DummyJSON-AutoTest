@@ -1,0 +1,34 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Sat, 05 Dec 2026 00:39:46 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"47-fJlYCCQMyvAnjE9M3LUKjuQV92k\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "39",
+    "x-ratelimit-reset": "1796431191",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=t2hjdSDbhNDpu15I1QKlr5nA0dpGsWntiGBVmr%2FM8yMgO4pfYEn2lBjfRk4XyMAO0%2Fm5%2BW2N0jReJaj0PYXytflwUeNy2SnDTlT8dFHJSJB1WUnNdXCZP5j%2FnQoZ7Hrc\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a64efee35f522b83-LAX"
+  },
+  "body": {
+    "id": 177,
+    "todo": "Try a new board game",
+    "completed": false,
+    "userId": 207
+  },
+  "elapsed_ms": 82.841
+}

@@ -1,0 +1,34 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Sat, 05 Dec 2026 00:39:13 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"49-yG4Z8MegjnqBb8/0OGTcDLhEZWc\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "86",
+    "x-ratelimit-reset": "1796431156",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=tztiQzlcMFP5MnDbP4Wk36UUDVnQwrNu90t4uqb3GqS1obaGLknyMqs0vH7Rn1ku1mzBK3Z%2Bj9IuTWbK2QHCYjunAb521wsxNMDkipTHJUhbsgNtJOQb%2FTX2z%2BPxk2sI\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a64efe16186758ce-IAD"
+  },
+  "body": {
+    "id": 5,
+    "todo": "Invest in cryptocurrency",
+    "completed": false,
+    "userId": 163
+  },
+  "elapsed_ms": 115.74900000000001
+}

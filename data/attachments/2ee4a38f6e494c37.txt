@@ -1,0 +1,21 @@
+DEBUG    dummyjson_test:data_generator.py:120 生成帖子数据: userId=1
+INFO     dummyjson_test:http_client.py:108 [POST] https://dummyjson.com/posts/add | attempt=1/3
+DEBUG    dummyjson_test:http_client.py:112 请求体: {'title': '标准法律只有一个一直你们过程这么那个一起.', 'body': '影响资料网络.一次文章怎么知道评论登录中文.人员两个标准现在今年合作.进入方式文化.欢迎你们提高通过一个游戏.处理政府教育可以时间过程说明.', 'userId': 1, 'tags': ['任何', '中文', '认为'], 'reactions': {'likes': 398, 'dislikes': 13}}
+DEBUG    urllib3.connectionpool:connectionpool.py:550 https://dummyjson.com:443 "POST /posts/add HTTP/1.1" 201 377
+INFO     dummyjson_test:http_client.py:125 响应状态码: 201 | 耗时: 0.081s
+INFO     dummyjson_test:keyword_actions.py:154 提取字段: id=252
+INFO     dummyjson_test:keyword_actions.py:106 字段值验证通过: title=标准法律只有一个一直你们过程这么那个一起.
+INFO     dummyjson_test:http_client.py:108 [GET] https://dummyjson.com/posts/1 | attempt=1/3
+DEBUG    urllib3.connectionpool:connectionpool.py:550 https://dummyjson.com:443 "GET /posts/1 HTTP/1.1" 200 None
+INFO     dummyjson_test:http_client.py:125 响应状态码: 200 | 耗时: 0.086s
+INFO     dummyjson_test:keyword_actions.py:106 字段值验证通过: id=1
+INFO     dummyjson_test:keyword_actions.py:103 字段非空验证通过: title
+INFO     dummyjson_test:http_client.py:108 [PUT] https://dummyjson.com/posts/1 | attempt=1/3
+DEBUG    dummyjson_test:http_client.py:112 请求体: {'title': 'Updated'}
+DEBUG    urllib3.connectionpool:connectionpool.py:550 https://dummyjson.com:443 "PUT /posts/1 HTTP/1.1" 200 None
+INFO     dummyjson_test:http_client.py:125 响应状态码: 200 | 耗时: 0.087s
+INFO     dummyjson_test:keyword_actions.py:106 字段值验证通过: title=Updated
+INFO     dummyjson_test:http_client.py:108 [DELETE] https://dummyjson.com/posts/1 | attempt=1/3
+DEBUG    urllib3.connectionpool:connectionpool.py:550 https://dummyjson.com:443 "DELETE /posts/1 HTTP/1.1" 200 None
+INFO     dummyjson_test:http_client.py:125 响应状态码: 200 | 耗时: 0.081s
+INFO     dummyjson_test:keyword_actions.py:106 字段值验证通过: isDeleted=True

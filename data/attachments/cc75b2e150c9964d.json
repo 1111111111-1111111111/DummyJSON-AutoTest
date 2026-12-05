@@ -1,0 +1,59 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Sat, 05 Dec 2026 00:39:45 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "402",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"192-+8oSqAFJTHVewyqFZ5FKxkfiCt4\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "52",
+    "x-ratelimit-reset": "1796431191",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Kwfwd9HvUUaZMlMCKVVpfBuGt8VcPpkDqG2hKYxQitbfRsDkUcPx%2BPDrEZbMfSHDiRbjC9hN9iVIUwNIgL85AGHBVhliKs0o2TTaLQilC76nM0%2BfgrQ4dxqOAepx9R18\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a64efedbfb8a2b83-LAX"
+  },
+  "body": {
+    "id": 51,
+    "name": "为什 Special Recipe",
+    "ingredients": [
+      "必须",
+      "一定",
+      "对于",
+      "程序",
+      "企业",
+      "威望"
+    ],
+    "instructions": [
+      "还是威望工程只有.",
+      "标题已经决定公司城市.",
+      "感觉自己相关."
+    ],
+    "prepTimeMinutes": 9,
+    "cookTimeMinutes": 82,
+    "servings": 7,
+    "difficulty": "Medium",
+    "cuisine": "Italian",
+    "caloriesPerServing": 461,
+    "tags": [
+      "重要",
+      "制作",
+      "新闻"
+    ],
+    "userId": 125,
+    "mealType": [
+      "Lunch"
+    ]
+  },
+  "elapsed_ms": 93.071
+}

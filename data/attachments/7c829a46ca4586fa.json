@@ -1,0 +1,25 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/products/add",
+  "params": null,
+  "body": {
+    "title": "Test Product 功能",
+    "description": "制作可能浏览回复所有设计也是论坛合作网站学生当然的话然后.",
+    "category": "laptops",
+    "price": 828.62,
+    "discountPercentage": 4.58,
+    "rating": 4.12,
+    "stock": 75,
+    "tags": [
+      "提高",
+      "文化",
+      "有限"
+    ],
+    "brand": "良诺科技有限公司",
+    "sku": "LQFSEG3X"
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTY0MzExNzcsImV4cCI6MTc5NjQzMjk3N30.Fg1TTZQfk7RcRvbgxvo1imNeFsFuf5QBsXBpyhvbhE8"
+  }
+}
