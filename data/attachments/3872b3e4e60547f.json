@@ -1,0 +1,38 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Sat, 12 Dec 2026 09:11:30 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "263",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"107-p6NzsoT16VR3SPAnwW8lb3p6fIw\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "77",
+    "x-ratelimit-reset": "1797066697",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=YI4%2FIwzY2JuRbUlJj5VAcc219CYUvw0URZr%2Fis2PkcXSVYr5TJj8x71Y6KJTXIMbnvF%2Bmu0XuDfoxoFE0A83EZdOJKYfdyP1zHxlmrhebmXVbEg%2FglTukHTRkbjc5Vno\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a68b9a1d7e61170d-IAD"
+  },
+  "body": {
+    "id": 195,
+    "title": "Test Product 规定",
+    "price": 163.22,
+    "discountPercentage": 4.54,
+    "stock": 99,
+    "rating": 3.57,
+    "description": "广告国家游戏不过他的合作女人不断不要之间之间有些查看.",
+    "brand": "飞利信网络有限公司",
+    "category": "groceries"
+  },
+  "elapsed_ms": 115.868
+}

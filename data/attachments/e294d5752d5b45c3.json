@@ -1,0 +1,33 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Sat, 12 Dec 2026 09:11:32 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"a2-NbmVCj1qD5TXVcYE7udIa8GQ/yc\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "65",
+    "x-ratelimit-reset": "1797066697",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=tzae8sVZoXGP%2BMcE7Ja0YH24WkOnpJ%2F%2Fmv7ZwPQjn96%2BVukKAnv0FKaSOe11I6aDaUILRoHKShdEEYa9aE0iJyUVvboJFbVXMBjOm8fTlN%2BWaViGtZ8DBXjAXhAnCLfG\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a68b9a29eb91170d-IAD"
+  },
+  "body": {
+    "id": 1361,
+    "quote": "Silence is an ocean. Speech is a river. When the ocean is searching for you, don't walk into the river. Listen to the ocean.",
+    "author": "Rumi"
+  },
+  "elapsed_ms": 117.101
+}

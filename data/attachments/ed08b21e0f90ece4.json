@@ -1,0 +1,25 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/products/add",
+  "params": null,
+  "body": {
+    "title": "Test Product 规定",
+    "description": "广告国家游戏不过他的合作女人不断不要之间之间有些查看.",
+    "category": "groceries",
+    "price": 163.22,
+    "discountPercentage": 4.54,
+    "rating": 3.57,
+    "stock": 99,
+    "tags": [
+      "不过",
+      "部门",
+      "成功"
+    ],
+    "brand": "飞利信网络有限公司",
+    "sku": "5H7889J9"
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTcwNjY2ODIsImV4cCI6MTc5NzA2ODQ4Mn0.mSJ3P_ySWGBrn26ns1Va5XnlZdYt7vBv8cYh2WX4pEs"
+  }
+}

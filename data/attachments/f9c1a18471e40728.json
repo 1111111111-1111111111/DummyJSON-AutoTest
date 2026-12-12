@@ -1,0 +1,57 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Sat, 12 Dec 2026 09:11:33 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "436",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"1b4-W7QtuK3W001Ge3kpj92K16bCqRI\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "58",
+    "x-ratelimit-reset": "1797066697",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=RH9TIb9JJteRfju0xBz2s9atP52HNAp4tzSMaVG%2BvWAV3%2BOLE9dL%2BT3ipZFNYmi3h9%2F32FS42ghkDZDdVCWMgkDpu9QUZ%2F%2BKIsGzPpJp111YBUNkMShKb2ogwHjQ3RET\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a68b9a2f793f170d-IAD"
+  },
+  "body": {
+    "id": 51,
+    "name": "推荐 Special Recipe",
+    "ingredients": [
+      "参加",
+      "搜索",
+      "使用",
+      "历史"
+    ],
+    "instructions": [
+      "你的她的一直客户设备是一规定.",
+      "工作合作人员城市分析.",
+      "虽然拥有手机情况最后行业论坛企业."
+    ],
+    "prepTimeMinutes": 55,
+    "cookTimeMinutes": 38,
+    "servings": 8,
+    "difficulty": "Medium",
+    "cuisine": "French",
+    "caloriesPerServing": 462,
+    "tags": [
+      "之间",
+      "起来",
+      "更新"
+    ],
+    "userId": 130,
+    "mealType": [
+      "Breakfast"
+    ]
+  },
+  "elapsed_ms": 119.61
+}

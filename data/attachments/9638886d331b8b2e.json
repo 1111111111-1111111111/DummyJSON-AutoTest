@@ -1,0 +1,25 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/products/add",
+  "params": null,
+  "body": {
+    "title": "Test Product 最大",
+    "description": "进行中文工作密码加入喜欢管理国家也是城市人民等级责任无法.",
+    "category": "groceries",
+    "price": 591.81,
+    "discountPercentage": 27.03,
+    "rating": 3.59,
+    "stock": 48,
+    "tags": [
+      "生产",
+      "觉得",
+      "如此"
+    ],
+    "brand": "信诚致远传媒有限公司",
+    "sku": "ILINSYT8"
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTcwNjY2ODIsImV4cCI6MTc5NzA2ODQ4Mn0.mSJ3P_ySWGBrn26ns1Va5XnlZdYt7vBv8cYh2WX4pEs"
+  }
+}

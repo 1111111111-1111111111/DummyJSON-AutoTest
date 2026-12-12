@@ -1,0 +1,38 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/recipes/add",
+  "params": null,
+  "body": {
+    "name": "推荐 Special Recipe",
+    "ingredients": [
+      "参加",
+      "搜索",
+      "使用",
+      "历史"
+    ],
+    "instructions": [
+      "你的她的一直客户设备是一规定.",
+      "工作合作人员城市分析.",
+      "虽然拥有手机情况最后行业论坛企业."
+    ],
+    "prepTimeMinutes": 55,
+    "cookTimeMinutes": 38,
+    "servings": 8,
+    "difficulty": "Medium",
+    "cuisine": "French",
+    "caloriesPerServing": 462,
+    "tags": [
+      "之间",
+      "起来",
+      "更新"
+    ],
+    "userId": 130,
+    "mealType": [
+      "Breakfast"
+    ]
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTcwNjY2ODIsImV4cCI6MTc5NzA2ODQ4Mn0.mSJ3P_ySWGBrn26ns1Va5XnlZdYt7vBv8cYh2WX4pEs"
+  }
+}

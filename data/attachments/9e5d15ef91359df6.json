@@ -1,0 +1,33 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Sat, 12 Dec 2026 09:10:59 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"53-L2xCbNBsHNSiLk+LIPUQRlsCbho\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "90",
+    "x-ratelimit-reset": "1797066668",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=q0LSM3p1J5NgfCJXu2WZhMuhMZHb1qrVy3sGRpETlZAU9tQrXhd6AWEPs71EexQ9aAns1jWvQ64eUn2e4k19RYKpsKvl4Lhf8gjTYVpcYZsSrD7CxW3yV27bqF8HHbZx\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a68b995b998ea9d0-IAD"
+  },
+  "body": {
+    "id": 884,
+    "quote": "Learning Never Exhausts The Mind.",
+    "author": "Leonardo Da Vinci"
+  },
+  "elapsed_ms": 11.647
+}

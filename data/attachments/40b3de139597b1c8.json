@@ -1,0 +1,97 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Sat, 12 Dec 2026 09:11:37 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "834",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"342-tQ6fsXDc0Xaj4thBwIxx7LWHRYc\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "98",
+    "x-ratelimit-reset": "1797066707",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=lf86qbdz1urtYES%2FGbCBF8AitNnkhHOkAkD2C3JPfdbTXzB%2BE58sjnx4Lk5BIAGalZyD1VxXOSGu%2B2ay8dVMShw%2BZe4hjmj21xe9XmpID6wJ7lQKia2gDZX2uxSM7jrD\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a68b9a492c8b170d-IAD"
+  },
+  "body": {
+    "id": 209,
+    "firstName": "鹏",
+    "lastName": "董",
+    "maidenName": "",
+    "age": 22,
+    "gender": "female",
+    "email": "gwei@example.net",
+    "phone": "15264503132",
+    "username": "qiulei",
+    "password": "GWI^bNamd+1_",
+    "birthDate": "1924-12-18",
+    "image": "",
+    "bloodGroup": "O-",
+    "height": 152.38,
+    "weight": 49.53,
+    "eyeColor": "Green",
+    "hair": {
+      "color": "",
+      "type": ""
+    },
+    "ip": "",
+    "address": {
+      "address": "",
+      "city": "",
+      "state": "",
+      "stateCode": "",
+      "postalCode": "",
+      "coordinates": {
+        "lat": null,
+        "lng": null
+      },
+      "country": ""
+    },
+    "macAddress": "",
+    "university": "",
+    "bank": {
+      "cardExpire": "",
+      "cardNumber": "",
+      "cardType": "",
+      "currency": "",
+      "iban": ""
+    },
+    "company": {
+      "department": "",
+      "name": "",
+      "title": "",
+      "address": {
+        "address": "",
+        "city": "",
+        "state": "",
+        "stateCode": "",
+        "postalCode": "",
+        "coordinates": {
+          "lat": null,
+          "lng": null
+        },
+        "country": ""
+      }
+    },
+    "ein": "",
+    "ssn": "",
+    "userAgent": "",
+    "crypto": {
+      "coin": "",
+      "wallet": "",
+      "network": ""
+    },
+    "role": "user"
+  },
+  "elapsed_ms": 118.90599999999999
+}

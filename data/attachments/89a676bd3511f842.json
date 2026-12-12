@@ -1,0 +1,65 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Sat, 12 Dec 2026 09:11:35 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"1d3-q1NuS613sdXqjuEFnE79cig8Ne0\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "39",
+    "x-ratelimit-reset": "1797066697",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=x%2BBkURCbMIvwY20%2B4QOd3l%2F5tQxVRio5zCWRvWH4jfmJZQI5IXcLKOmjXXtPxJkGhah6%2FPEB2Vgui67AtWgmYJVUyneHxmI9BwE1ysL6usmEttDD3%2BFFKOYHrHtwYTvD\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a68b9a3e2896170d-IAD"
+  },
+  "body": {
+    "todos": [
+      {
+        "id": 11,
+        "todo": "Invite some friends over for a game night",
+        "completed": false,
+        "userId": 104
+      },
+      {
+        "id": 12,
+        "todo": "Have a football scrimmage with some friends",
+        "completed": false,
+        "userId": 32
+      },
+      {
+        "id": 13,
+        "todo": "Text a friend you haven't talked to in a long time",
+        "completed": true,
+        "userId": 2
+      },
+      {
+        "id": 14,
+        "todo": "Organize pantry",
+        "completed": false,
+        "userId": 46
+      },
+      {
+        "id": 15,
+        "todo": "Buy a new house decoration",
+        "completed": true,
+        "userId": 105
+      }
+    ],
+    "total": 254,
+    "skip": 10,
+    "limit": 5
+  },
+  "elapsed_ms": 116.42
+}

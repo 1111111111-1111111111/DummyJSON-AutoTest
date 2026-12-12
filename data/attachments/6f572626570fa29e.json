@@ -1,0 +1,47 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Sat, 12 Dec 2026 09:11:22 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "337",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"151-XVn39VJkpCZ7rJ0zPA/+Xcp9SkI\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "82",
+    "x-ratelimit-reset": "1797066687",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Jz6pf7zjnWVp1W20deG8UPM6QqutAwmg%2BeL4BkaXmu86tqbdK9eViIBTWMCDatpgohchH4QoGtoUKvsZ2d42nlToEXDWmWULzNrBw9%2FLm%2FcZKs8L39e45jARnxHoq5Bs\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a68b99ee7d2f170d-IAD"
+  },
+  "body": {
+    "id": 209,
+    "products": [
+      {
+        "id": 114,
+        "title": "Kawasaki Z800",
+        "price": 8999.99,
+        "quantity": 9,
+        "total": 80999.91,
+        "discountPercentage": 9.77,
+        "discountedPrice": 73086,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/motorcycle/kawasaki-z800/thumbnail.webp"
+      }
+    ],
+    "total": 80999.91,
+    "discountedTotal": 73086,
+    "userId": 1,
+    "totalProducts": 1,
+    "totalQuantity": 9
+  },
+  "elapsed_ms": 117.732
+}

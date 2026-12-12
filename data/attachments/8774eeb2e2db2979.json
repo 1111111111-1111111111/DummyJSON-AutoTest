@@ -1,0 +1,77 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Sat, 12 Dec 2026 09:11:23 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "etag": "W/\"40b-3aaciKlFAFRYhKYXiyrv5e0Qlu0\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "75",
+    "x-ratelimit-reset": "1797066687",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=rSS%2F6ZmBxifG5t9%2Fhm9JwaoIVM14e7Z6Gp7%2FD0p8WVhEIoWn6%2FaHDFgtj8LFtKof1WWrfQ0YvWki4h2jwnAgH3G8%2FG4C0BORE8wauU0MxfxGkzdCrfenl%2FjvJFOScHrz\"}]}",
+    "Server": "cloudflare",
+    "CF-RAY": "a68b99f3fb75170d-IAD"
+  },
+  "body": {
+    "id": 209,
+    "products": [
+      {
+        "id": 189,
+        "title": "Red Shoes",
+        "price": 34.99,
+        "quantity": 3,
+        "total": 104.97,
+        "discountPercentage": 17.69,
+        "discountedPrice": 86,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/thumbnail.webp"
+      },
+      {
+        "id": 93,
+        "title": "Brown Leather Belt Watch",
+        "price": 89.99,
+        "quantity": 8,
+        "total": 719.92,
+        "discountPercentage": 5.99,
+        "discountedPrice": 677,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp"
+      },
+      {
+        "id": 181,
+        "title": "Marni Red & Black Suit",
+        "price": 179.99,
+        "quantity": 7,
+        "total": 1259.93,
+        "discountPercentage": 19.02,
+        "discountedPrice": 1020,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/thumbnail.webp"
+      },
+      {
+        "id": 140,
+        "title": "Basketball",
+        "price": 14.99,
+        "quantity": 9,
+        "total": 134.91,
+        "discountPercentage": 7.44,
+        "discountedPrice": 125,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp"
+      }
+    ],
+    "total": 2219.73,
+    "discountedTotal": 1908,
+    "userId": 1,
+    "totalProducts": 4,
+    "totalQuantity": 27
+  },
+  "elapsed_ms": 130.158
+}

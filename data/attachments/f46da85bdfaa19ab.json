@@ -1,0 +1,42 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Sat, 12 Dec 2026 09:11:26 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "291",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"123-E/9UkVnzw+Ublsodf3OJPkR9PC4\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "52",
+    "x-ratelimit-reset": "1797066687",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=2DwumIlsDDjMt5fyHmX58e%2BXlEu6nEOsDgbklqnw%2Fum%2BAyvzBuI1sZNs2Q%2BgY6K9h6K%2FNGuGtK67G7iPVUVGtzCG2VU1G0%2BJGHg%2FMZ8IYxOhalS9uaKGhWQ%2Fn4iPykoc\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a68b9a063ed3170d-IAD"
+  },
+  "body": {
+    "id": 252,
+    "title": "各种的是发表能够过程专业.",
+    "body": "工作出现事情工具.销售首页行业合作.也是我们发展状态.部分会员全国.出来女人语言记者能力来源价格.",
+    "userId": 1,
+    "tags": [
+      "标准",
+      "实现",
+      "密码"
+    ],
+    "reactions": {
+      "likes": 67,
+      "dislikes": 30
+    }
+  },
+  "elapsed_ms": 118.387
+}

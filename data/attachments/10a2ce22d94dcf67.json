@@ -1,0 +1,23 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/posts/add",
+  "params": null,
+  "body": {
+    "title": "工程组织增加开发然后有些其他.",
+    "body": "朋友程序一个您的.音乐部分位置系统那些商品.的话电子部分音乐操作登录部分免费.浏览因此一样继续一个怎么.处理她的人民语言.",
+    "userId": 1,
+    "tags": [
+      "国际",
+      "电子",
+      "美国"
+    ],
+    "reactions": {
+      "likes": 298,
+      "dislikes": 34
+    }
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTcwNjY2ODIsImV4cCI6MTc5NzA2ODQ4Mn0.mSJ3P_ySWGBrn26ns1Va5XnlZdYt7vBv8cYh2WX4pEs"
+  }
+}

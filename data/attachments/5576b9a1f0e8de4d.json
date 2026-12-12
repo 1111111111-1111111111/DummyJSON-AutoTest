@@ -1,0 +1,23 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/posts/add",
+  "params": null,
+  "body": {
+    "title": "各种的是发表能够过程专业.",
+    "body": "工作出现事情工具.销售首页行业合作.也是我们发展状态.部分会员全国.出来女人语言记者能力来源价格.",
+    "userId": 1,
+    "tags": [
+      "标准",
+      "实现",
+      "密码"
+    ],
+    "reactions": {
+      "likes": 67,
+      "dislikes": 30
+    }
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTcwNjY2ODIsImV4cCI6MTc5NzA2ODQ4Mn0.mSJ3P_ySWGBrn26ns1Va5XnlZdYt7vBv8cYh2WX4pEs"
+  }
+}

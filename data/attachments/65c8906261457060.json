@@ -1,0 +1,38 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Sat, 12 Dec 2026 09:11:28 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "273",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"111-NpgdpEJlEdSdq3HFAt6sAfPJI8M\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "84",
+    "x-ratelimit-reset": "1797066697",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=30FB%2FF7Yywcl3pEnTBiQAlJ%2BUSvt2geDrJY7stI1HzwewqOfn8uUSh%2Bm4ai3%2B0IY6LuNkMzjLrh9qzxeO07PvQe0DtaqKrssIhqyfHqXqdQbatKmI2n02qMoe60lsrrc\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a68b9a153d8a170d-IAD"
+  },
+  "body": {
+    "id": 195,
+    "title": "Test Product 最大",
+    "price": 591.81,
+    "discountPercentage": 27.03,
+    "stock": 48,
+    "rating": 3.59,
+    "description": "进行中文工作密码加入喜欢管理国家也是城市人民等级责任无法.",
+    "brand": "信诚致远传媒有限公司",
+    "category": "groceries"
+  },
+  "elapsed_ms": 117.688
+}

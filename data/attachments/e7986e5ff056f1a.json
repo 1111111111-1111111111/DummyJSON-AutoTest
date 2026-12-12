@@ -1,0 +1,37 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Sat, 12 Dec 2026 09:11:24 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "140",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"8c-CDhz1wGBknLd8DKNOoJ2j8ynaLM\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "70",
+    "x-ratelimit-reset": "1797066687",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=hGuKFo1q%2BchGHHdeLycz15hPbCRszMaAtAp4Bm2bTRb9Ov%2BCww4qUDkZC5V1p5HmNLc6441Tr355q5LP%2F%2B6qlLJ7oD3lzDwDTVIJbnjFrmJQS49%2FNV5nHWXDganuTwYw\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a68b99f80ff4170d-IAD"
+  },
+  "body": {
+    "id": 341,
+    "body": "地区计划能力下载深圳关系手机法律.",
+    "postId": 3,
+    "user": {
+      "id": 5,
+      "username": "emmaj",
+      "fullName": "Emma Miller"
+    }
+  },
+  "elapsed_ms": 115.40899999999999
+}
