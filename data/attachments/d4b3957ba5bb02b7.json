@@ -1,0 +1,42 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Fri, 18 Dec 2026 21:38:01 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "370",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"172-V3ehZGrBDe6F6l2F0aBFZZXt89c\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "58",
+    "x-ratelimit-reset": "1797629887",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=6ROzMOtINdHUli78FIujby60exrH%2FW%2BXyAwRMS2DfG91UD0nwPhC%2Fc5gJbVcRS%2FMovc%2FJO%2FOP45z7aR6QVGqRo6kgMDNpjRAkFaDr%2FwyGLq14TJtPEfjgeBT0wJybxoT\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6c14fe6cc007a2d-LAX"
+  },
+  "body": {
+    "id": 252,
+    "title": "还是能力说明资料人民处理比较电子学习.",
+    "body": "详细数据过程应该首页网站.说明登录怎么孩子.历史游戏由于信息.现在服务而且软件.您的之后日本美国法律全部.今年服务各种可是其中作者完成新闻.",
+    "userId": 1,
+    "tags": [
+      "社区",
+      "设备",
+      "日期"
+    ],
+    "reactions": {
+      "likes": 20,
+      "dislikes": 11
+    }
+  },
+  "elapsed_ms": 101.475
+}

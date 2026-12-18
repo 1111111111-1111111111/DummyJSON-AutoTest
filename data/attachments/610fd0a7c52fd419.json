@@ -1,0 +1,33 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Fri, 18 Dec 2026 21:38:05 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"65-bG59KnlO1yZRwjhMCNJa8Bi8PpI\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "28",
+    "x-ratelimit-reset": "1797629887",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=STX40smih7sRukRIFIfhsyLH9%2BcXXowSyST9VjN%2Bz843Mkq2tUGEteB4B5qw66bSVG4Iz7EmkofrFfjX3%2BcovJfxVU6RruJKnM7t3mW2jQhF%2Bg8iGPAxpXTzL%2BF930v6\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a6c15001686b7a2d-LAX"
+  },
+  "body": {
+    "id": 937,
+    "quote": "Those Who Dare To Fail Miserably Can Achieve Greatly.",
+    "author": "John F. Kennedy"
+  },
+  "elapsed_ms": 102.16799999999999
+}

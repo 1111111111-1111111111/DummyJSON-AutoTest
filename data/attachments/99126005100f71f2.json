@@ -1,0 +1,33 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Fri, 18 Dec 2026 21:38:12 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"78-ocmLz/uoif7+9NSK1v+nliIWKo4\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "51",
+    "x-ratelimit-reset": "1797629897",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=xA%2B6w3el7pc7%2FtSXltSRrs9%2Fy%2FdfazcnrVH0f5hEffrxwkNjTuGZlFhs%2FMzuVu5bPohjZllHUrSozHPPU4%2BeS%2FaETYq01F48lcrQe4Hnb8i3WAIcYkfraPlln4vJIekD\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a6c1502ac8e77a2d-LAX"
+  },
+  "body": {
+    "id": 501,
+    "quote": "God gave me Parkinson's syndrome to show me I'm not 'The Greatest' - he is.",
+    "author": "Muhammad Ali"
+  },
+  "elapsed_ms": 104.983
+}

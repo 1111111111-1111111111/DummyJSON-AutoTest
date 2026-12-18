@@ -1,0 +1,33 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Fri, 18 Dec 2026 21:37:27 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"79-p/Q1o73gZDNy4vynd24upefWNgU\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "96",
+    "x-ratelimit-reset": "1797629857",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=qrOGLrpEjgzy5od4ylY7xgmmk5xEoAQK%2FVHLeDd6gwrTrjYClBT52J4UAkga%2FLIRe%2B25KkAa8RcxDUDnH8XIn%2FcEebng79HHt9fgPtF53Wz1VHsEPupj6fEf9DCDWJfI\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a6c14f11592fa227-MSP"
+  },
+  "body": {
+    "id": 280,
+    "quote": "I Shall The Effect Of This Good Lesson Keeps As Watchman To My Heart.",
+    "author": "William Shakespeare"
+  },
+  "elapsed_ms": 55.579
+}

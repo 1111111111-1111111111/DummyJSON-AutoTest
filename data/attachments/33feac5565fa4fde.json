@@ -1,0 +1,57 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Fri, 18 Dec 2026 21:37:58 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "582",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"246-q0a8725X/+QUYUgJSE9ADKuUThg\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "89",
+    "x-ratelimit-reset": "1797629887",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5OZORbvhoVYPPaT3Pc8S3%2FT7vG9%2FvsBRCuH60kQxIY%2Fz3LpGDZuSrsY01g2prYj7LCtWt%2BO%2FUlQE5pwP8jmC2s5JXoIVRrqxxa50AGcJTVOmSuokBtY7Btn7K64p3Hrj\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6c14fd19d657a2d-LAX"
+  },
+  "body": {
+    "id": 209,
+    "products": [
+      {
+        "id": 77,
+        "title": "Yellow Peeler",
+        "price": 5.99,
+        "quantity": 9,
+        "total": 53.910000000000004,
+        "discountPercentage": 12.48,
+        "discountedPrice": 47,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/thumbnail.webp"
+      },
+      {
+        "id": 165,
+        "title": "Short Frock",
+        "price": 24.99,
+        "quantity": 5,
+        "total": 124.94999999999999,
+        "discountPercentage": 13.45,
+        "discountedPrice": 108,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/tops/short-frock/thumbnail.webp"
+      }
+    ],
+    "total": 178.85999999999999,
+    "discountedTotal": 155,
+    "userId": 1,
+    "totalProducts": 2,
+    "totalQuantity": 14
+  },
+  "elapsed_ms": 103.604
+}

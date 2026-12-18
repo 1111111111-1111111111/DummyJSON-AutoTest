@@ -1,0 +1,57 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Fri, 18 Dec 2026 21:38:06 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "434",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"1b2-+wSz2g766Pmtz4rBDuJq4ZEvvQs\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "21",
+    "x-ratelimit-reset": "1797629887",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=zV288l8DxYeKWYr%2F%2Fqad14ZCKwLe2a%2FKb%2FgO0Lz7y%2BFsEJNdbe8UKIxy0l%2BsL0jQRY93Uv7jSctJ%2BAE9TvM21feWRL9o3kLh1dSdqvXk3ORCC2PLMEs%2F%2Fqfk8Fs818TI\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6c150062fbc7a2d-LAX"
+  },
+  "body": {
+    "id": 51,
+    "name": "全部 Special Recipe",
+    "ingredients": [
+      "根据",
+      "上海",
+      "不过",
+      "不断"
+    ],
+    "instructions": [
+      "开发人民正在通过空间有些重要.",
+      "重要类别什么表示手机.",
+      "介绍中心目前下载比较然后公司汽车."
+    ],
+    "prepTimeMinutes": 57,
+    "cookTimeMinutes": 60,
+    "servings": 3,
+    "difficulty": "Medium",
+    "cuisine": "Indian",
+    "caloriesPerServing": 337,
+    "tags": [
+      "然后",
+      "女人",
+      "您的"
+    ],
+    "userId": 102,
+    "mealType": [
+      "Dessert"
+    ]
+  },
+  "elapsed_ms": 102.347
+}

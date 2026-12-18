@@ -1,0 +1,57 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Fri, 18 Dec 2026 21:37:57 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "575",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"23f-fLyr3fmGhvB7AcQzSplk7FQF8f4\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "97",
+    "x-ratelimit-reset": "1797629887",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=oYZlWhRx61D9lQ4%2BkXhjs2B1SUCzrtIHMGGUDVihJn5apnBqGaBmHom5EzYOD7kdrVh6ZIYOUhr01IasQebN89ZhyzJEP%2FsLwuYqyxJrLD2EKB5w89wEBplR1GPt9cLc\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6c14fcc8e157a2d-LAX"
+  },
+  "body": {
+    "id": 209,
+    "products": [
+      {
+        "id": 41,
+        "title": "Tissue Paper Box",
+        "price": 2.49,
+        "quantity": 10,
+        "total": 24.900000000000002,
+        "discountPercentage": 13.28,
+        "discountedPrice": 22,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/thumbnail.webp"
+      },
+      {
+        "id": 128,
+        "title": "Realme C35",
+        "price": 149.99,
+        "quantity": 8,
+        "total": 1199.92,
+        "discountPercentage": 15.3,
+        "discountedPrice": 1016,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp"
+      }
+    ],
+    "total": 1224.8200000000002,
+    "discountedTotal": 1038,
+    "userId": 1,
+    "totalProducts": 2,
+    "totalQuantity": 18
+  },
+  "elapsed_ms": 121.724
+}

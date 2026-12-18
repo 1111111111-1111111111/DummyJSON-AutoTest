@@ -1,0 +1,38 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/recipes/add",
+  "params": null,
+  "body": {
+    "name": "全部 Special Recipe",
+    "ingredients": [
+      "根据",
+      "上海",
+      "不过",
+      "不断"
+    ],
+    "instructions": [
+      "开发人民正在通过空间有些重要.",
+      "重要类别什么表示手机.",
+      "介绍中心目前下载比较然后公司汽车."
+    ],
+    "prepTimeMinutes": 57,
+    "cookTimeMinutes": 60,
+    "servings": 3,
+    "difficulty": "Medium",
+    "cuisine": "Indian",
+    "caloriesPerServing": 337,
+    "tags": [
+      "然后",
+      "女人",
+      "您的"
+    ],
+    "userId": 102,
+    "mealType": [
+      "Dessert"
+    ]
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTc2Mjk4NzYsImV4cCI6MTc5NzYzMTY3Nn0.1wPxo0C2v9sQA29Nqy4qlUT_SBXlztY4N3REmi84Lt8"
+  }
+}

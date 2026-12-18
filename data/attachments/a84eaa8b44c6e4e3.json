@@ -1,0 +1,25 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/products/add",
+  "params": null,
+  "body": {
+    "title": "Test Product 实现",
+    "description": "一个有限发现方面设计广告帖子其他美国之后不断国内国内必须是一由于城市北京系列.",
+    "category": "furniture",
+    "price": 901.96,
+    "discountPercentage": 8.13,
+    "rating": 3.89,
+    "stock": 6,
+    "tags": [
+      "方面",
+      "您的",
+      "活动"
+    ],
+    "brand": "浦华众城网络有限公司",
+    "sku": "TDL7VK5M"
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTc2Mjk4NzYsImV4cCI6MTc5NzYzMTY3Nn0.1wPxo0C2v9sQA29Nqy4qlUT_SBXlztY4N3REmi84Lt8"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Fri, 18 Dec 2026 21:38:03 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "301",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"12d-TDYgAGx0g0VvQk+5W+B8UGIf+68\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "40",
+    "x-ratelimit-reset": "1797629887",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ZWKqSj6rpqlCVdFFLXckSuAsB2yIBJkz7HD46HMhzvaexxHMtdKeKPHj33FjzygfE%2BoBMqMZ%2FXuIyWpNIpi1XNgo1V5jq84nzvt%2Bn7Gm7Tsy8esXqYqss0djZQe2298K\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6c14ff63d0d7a2d-LAX"
+  },
+  "body": {
+    "id": 195,
+    "title": "Test Product 实现",
+    "price": 901.96,
+    "discountPercentage": 8.13,
+    "stock": 6,
+    "rating": 3.89,
+    "description": "一个有限发现方面设计广告帖子其他美国之后不断国内国内必须是一由于城市北京系列.",
+    "brand": "浦华众城网络有限公司",
+    "category": "furniture"
+  },
+  "elapsed_ms": 113.015
+}

@@ -1,0 +1,97 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Fri, 18 Dec 2026 21:38:11 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "841",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"349-sNrdoY+olwV4Ool0qLq8XSUeAqc\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "63",
+    "x-ratelimit-reset": "1797629897",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=uoidCkmsaxv9YXPwYvJ4i01E2rRAirHbQ83a4ad%2B2yonMABemgM5cLbqFQna2RJAsTtWDJOKnbqmrxP7OZzuaPQMqigDy5q4XD03H6yezdX8y4PhuQpbTSl8aKZ%2BrLl0\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6c150225d377a2d-LAX"
+  },
+  "body": {
+    "id": 209,
+    "firstName": "建国",
+    "lastName": "王",
+    "maidenName": "",
+    "age": 76,
+    "gender": "male",
+    "email": "kongxiulan@example.org",
+    "phone": "17663216290",
+    "username": "tianjie",
+    "password": "9#C5NN%uw71L",
+    "birthDate": "1921-09-07",
+    "image": "",
+    "bloodGroup": "B+",
+    "height": 150.28,
+    "weight": 54.12,
+    "eyeColor": "Gray",
+    "hair": {
+      "color": "",
+      "type": ""
+    },
+    "ip": "",
+    "address": {
+      "address": "",
+      "city": "",
+      "state": "",
+      "stateCode": "",
+      "postalCode": "",
+      "coordinates": {
+        "lat": null,
+        "lng": null
+      },
+      "country": ""
+    },
+    "macAddress": "",
+    "university": "",
+    "bank": {
+      "cardExpire": "",
+      "cardNumber": "",
+      "cardType": "",
+      "currency": "",
+      "iban": ""
+    },
+    "company": {
+      "department": "",
+      "name": "",
+      "title": "",
+      "address": {
+        "address": "",
+        "city": "",
+        "state": "",
+        "stateCode": "",
+        "postalCode": "",
+        "coordinates": {
+          "lat": null,
+          "lng": null
+        },
+        "country": ""
+      }
+    },
+    "ein": "",
+    "ssn": "",
+    "userAgent": "",
+    "crypto": {
+      "coin": "",
+      "wallet": "",
+      "network": ""
+    },
+    "role": "user"
+  },
+  "elapsed_ms": 101.55699999999999
+}

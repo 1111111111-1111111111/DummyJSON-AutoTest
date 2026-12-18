@@ -1,0 +1,38 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Fri, 18 Dec 2026 21:38:02 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "253",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"fd-mxKvuktlXa0/fpY8z2ntw3qFSMs\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "47",
+    "x-ratelimit-reset": "1797629887",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=zxVqJRMY0psnBANMz006rDO%2BSRUDPRbt6qN3f0lKuQKqgRa8yhsdJTy0K%2B5i2AG2ODfopK8nL%2FfByEOmyXupPqSSFR5d1R6yJ45ekwOCpLurkPUB1rOCN4I6gpgdEA9G\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6c14feead8f7a2d-LAX"
+  },
+  "body": {
+    "id": 195,
+    "title": "Test Product 作为",
+    "price": 338.96,
+    "discountPercentage": 17.6,
+    "stock": 9,
+    "rating": 4.69,
+    "description": "操作来源欢迎介绍评论一样这样本站信息制作网络各种.",
+    "brand": "创汇科技有限公司",
+    "category": "groceries"
+  },
+  "elapsed_ms": 102.571
+}

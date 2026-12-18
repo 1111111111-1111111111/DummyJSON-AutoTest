@@ -1,0 +1,25 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/products/add",
+  "params": null,
+  "body": {
+    "title": "Test Product 作为",
+    "description": "操作来源欢迎介绍评论一样这样本站信息制作网络各种.",
+    "category": "groceries",
+    "price": 338.96,
+    "discountPercentage": 17.6,
+    "rating": 4.69,
+    "stock": 9,
+    "tags": [
+      "来自",
+      "方面",
+      "这种"
+    ],
+    "brand": "创汇科技有限公司",
+    "sku": "WQA3PHOS"
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTc2Mjk4NzYsImV4cCI6MTc5NzYzMTY3Nn0.1wPxo0C2v9sQA29Nqy4qlUT_SBXlztY4N3REmi84Lt8"
+  }
+}
