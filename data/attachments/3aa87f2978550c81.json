@@ -1,0 +1,30 @@
+{
+  "status_code": 404,
+  "headers": {
+    "Date": "Fri, 25 Dec 2026 22:31:33 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "44",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"2c-+VXKYpUXwk1H4KjXRCCCO/wXDBY\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "58",
+    "x-ratelimit-reset": "1798237899",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=xDFtztv%2FUezHaV7yX%2BhL%2F7Q9xwG0VG5%2FNknYib15F6fqwm9cIFBL8qg%2B3c624vQ4dzJSsG9UecxAzsi7A8lQccDWbsZYQ8MK%2FwTqpxpKTDif0qSJpfOfcclaeQErfgTn\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6fb4bf489d23dec-IAD"
+  },
+  "body": {
+    "message": "User with id '99999' not found"
+  },
+  "elapsed_ms": 122.66499999999999
+}

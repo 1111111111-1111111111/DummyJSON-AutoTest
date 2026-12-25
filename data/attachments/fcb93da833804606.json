@@ -1,0 +1,33 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Fri, 25 Dec 2026 22:30:44 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"8a-GChoIIgh7LAl0se7wTsne/1vkdY\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "90",
+    "x-ratelimit-reset": "1798237854",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=E%2FA%2F9mZZoG6p2jwm4GmygXHC2f9g2JpiV6LF94Y7Vmd%2F0OiX95p7ghC1MPmH1AajZ3zJbKgkUvfm5Ll8PLRDPgcrhOQJJHdNDs06BPGoSEz52SvHJ1lLiAFDuv6778Rk\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a6fb4ac13d19afe8-PDX"
+  },
+  "body": {
+    "id": 914,
+    "quote": "There is greatness in the fear of God, contentment in faith of God, and honour in humility.",
+    "author": "Abu Bakr (R.A)"
+  },
+  "elapsed_ms": 83.465
+}

@@ -1,0 +1,23 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/posts/add",
+  "params": null,
+  "body": {
+    "title": "具有责任电话资源部分首页由于.",
+    "body": "搜索基本文化今年之间.提高通过应该在线以下经济这么提供.发生没有这是一样.管理他的标准企业表示只要规定.发布觉得起来非常上海位置.",
+    "userId": 1,
+    "tags": [
+      "作为",
+      "论坛",
+      "活动"
+    ],
+    "reactions": {
+      "likes": 44,
+      "dislikes": 14
+    }
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTgyMzc4NzYsImV4cCI6MTc5ODIzOTY3Nn0.mJs8sdRVJrdmQZKj_RWWoWJ_iHHeGPHud3XwwUntNmw"
+  }
+}

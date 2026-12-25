@@ -1,0 +1,47 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Fri, 25 Dec 2026 22:31:16 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "367",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"16f-sFoELXRxkDFNsqat0q4F4KgYx6c\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "82",
+    "x-ratelimit-reset": "1798237879",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=4F80hfVBGbdSCr4sL5sOYhk4Wf5r%2Fv0LU427frmBaF27u7duSWnabMZnHESwGvKBxNwi%2BL6K9qcjxKSr97cv28KGYqFKXdRJdnXDIEqyI8zjF%2FLUSmSlyoQDMqUq7qH7\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6fb4b8a1aaa3dec-IAD"
+  },
+  "body": {
+    "id": 209,
+    "products": [
+      {
+        "id": 15,
+        "title": "Wooden Bathroom Sink With Mirror",
+        "price": 799.99,
+        "quantity": 4,
+        "total": 3199.96,
+        "discountPercentage": 8.8,
+        "discountedPrice": 2918,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/thumbnail.webp"
+      }
+    ],
+    "total": 3199.96,
+    "discountedTotal": 2918,
+    "userId": 1,
+    "totalProducts": 1,
+    "totalQuantity": 4
+  },
+  "elapsed_ms": 120.62599999999999
+}

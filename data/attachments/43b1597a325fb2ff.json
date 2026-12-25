@@ -1,0 +1,33 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Fri, 25 Dec 2026 22:31:26 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"73-mG31FMnaaKzY+zj+DI+MCjb5yRM\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "51",
+    "x-ratelimit-reset": "1798237889",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=7X86O3A6ffE1yA2Jyx73CLoUIQVhOOtyWrJUUqpsbdQghqk6jnjOMwp6DZB030Tf833H8%2BwoNt26elglPIv32lXtT9gPzbD%2FgeXa98bD3kTKT1TZJ2s4lYWdstfaOiY1\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a6fb4bc7af9e3dec-IAD"
+  },
+  "body": {
+    "id": 562,
+    "quote": "You Can Never Solve A Problem On The Level On Which It Was Created.",
+    "author": "Albert Einstein"
+  },
+  "elapsed_ms": 145.13400000000001
+}

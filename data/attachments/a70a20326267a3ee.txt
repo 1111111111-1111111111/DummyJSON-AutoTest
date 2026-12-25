@@ -1,0 +1,8 @@
+DEBUG    dummyjson_test:data_generator.py:204 生成食谱数据: 这么 Special Recipe
+INFO     dummyjson_test:base_api.py:86 POST /recipes/add
+INFO     dummyjson_test:http_client.py:108 [POST] https://dummyjson.com/recipes/add | attempt=1/3
+DEBUG    dummyjson_test:http_client.py:112 请求体: {'name': '这么 Special Recipe', 'ingredients': ['事情', '基本', '学校', '有限', '今天', '汽车', '非常'], 'instructions': ['网络次数帮助一下标题开发.', '政府女人出现目前.', '合作他的详细提高.', '一些进行谢谢只是今年一个密码.', '方法个人因此主题之间决定工程大学.'], 'prepTimeMinutes': 51, 'cookTimeMinutes': 59, 'servings': 1, 'difficulty': 'Hard', 'cuisine': 'French', 'caloriesPerServing': 435, 'tags': ['语言', '一样', '公司'], 'userId': 114, 'mealType': ['Breakfast']}
+DEBUG    urllib3.connectionpool:connectionpool.py:550 https://dummyjson.com:443 "POST /recipes/add HTTP/1.1" 201 523
+INFO     dummyjson_test:http_client.py:125 响应状态码: 201 | 耗时: 0.123s
+INFO     dummyjson_test:assertions.py:24 断言通过: id 非空
+INFO     dummyjson_test:assertions.py:18 断言通过: name=这么 Special Recipe

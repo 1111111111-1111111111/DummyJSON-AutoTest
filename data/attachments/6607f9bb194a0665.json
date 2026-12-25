@@ -1,0 +1,38 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Fri, 25 Dec 2026 22:31:25 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "302",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"12e-+eSi2oa9caasim2Q4IggP210J98\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "56",
+    "x-ratelimit-reset": "1798237889",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=FWBcrJrj8wdPMBmGbpGxTH3z6J49rNuf0%2FcmUi0eMBUohEvRL8KEBoLBE26eXjiBbVfI0KJc0WAPq%2BpGM%2Fcwk1FUiT5IiF9KazagQROHTeVWnVQEGAuUBkcSJxxJfKcj\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6fb4bc128b03dec-IAD"
+  },
+  "body": {
+    "id": 195,
+    "title": "Test Product 正在",
+    "price": 603.37,
+    "discountPercentage": 5.95,
+    "stock": 74,
+    "rating": 4.44,
+    "description": "以后美国我们决定一定很多空间搜索学生发生成为网上最大电话公司社区可是那些内容.",
+    "brand": "菊风公司科技有限公司",
+    "category": "groceries"
+  },
+  "elapsed_ms": 124.067
+}

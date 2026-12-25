@@ -1,0 +1,38 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Fri, 25 Dec 2026 22:31:24 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "259",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"103-+k7d5bwV8uQkVJyfilx9JVPrnSw\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "63",
+    "x-ratelimit-reset": "1798237889",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Y%2BiTsps32k4%2BWPYM4VAcilfxaoY7FHztq42Hb7lJvEWlE0GaKDmWRsKJYlwqXkhmRXXaVFrPZZunT48b%2Fgbttm20lm%2FRDah8kjiT0KZGkP1lpKNYiExaf%2BV843pPdOzX\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6fb4bb8a9033dec-IAD"
+  },
+  "body": {
+    "id": 195,
+    "title": "Test Product 如果",
+    "price": 564.7,
+    "discountPercentage": 0.01,
+    "stock": 88,
+    "rating": 4.61,
+    "description": "能够因为介绍介绍系列深圳准备中文中国重要如何.",
+    "brand": "惠派国际公司传媒有限公司",
+    "category": "groceries"
+  },
+  "elapsed_ms": 119.262
+}

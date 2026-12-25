@@ -1,0 +1,34 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Fri, 25 Dec 2026 22:30:45 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"46-aV8hj/gVS1YGkRZPq8Mui/qQQCw\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "85",
+    "x-ratelimit-reset": "1798237854",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Ukgf0Gn%2BYnuZ2rqZAFozX2ZtErou6aNJSTNiuZ1VtartTWw7pULQJNFt2i7uAdBQ0eukLhI0kOqocw1gXbM0Y0kSmc%2BUlFNwESpl%2BTQBrSLfIOuYfU0zznmQ2iTiauSA\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a6fb4ac38a40afe8-PDX"
+  },
+  "body": {
+    "id": 136,
+    "todo": "Conquer one of fears",
+    "completed": false,
+    "userId": 40
+  },
+  "elapsed_ms": 80.914
+}

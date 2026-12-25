@@ -1,0 +1,43 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/recipes/add",
+  "params": null,
+  "body": {
+    "name": "这么 Special Recipe",
+    "ingredients": [
+      "事情",
+      "基本",
+      "学校",
+      "有限",
+      "今天",
+      "汽车",
+      "非常"
+    ],
+    "instructions": [
+      "网络次数帮助一下标题开发.",
+      "政府女人出现目前.",
+      "合作他的详细提高.",
+      "一些进行谢谢只是今年一个密码.",
+      "方法个人因此主题之间决定工程大学."
+    ],
+    "prepTimeMinutes": 51,
+    "cookTimeMinutes": 59,
+    "servings": 1,
+    "difficulty": "Hard",
+    "cuisine": "French",
+    "caloriesPerServing": 435,
+    "tags": [
+      "语言",
+      "一样",
+      "公司"
+    ],
+    "userId": 114,
+    "mealType": [
+      "Breakfast"
+    ]
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTgyMzc4NzYsImV4cCI6MTc5ODIzOTY3Nn0.mJs8sdRVJrdmQZKj_RWWoWJ_iHHeGPHud3XwwUntNmw"
+  }
+}

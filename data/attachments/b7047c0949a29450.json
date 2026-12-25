@@ -1,0 +1,24 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/users/add",
+  "params": null,
+  "body": {
+    "firstName": "玉",
+    "lastName": "陆",
+    "age": 68,
+    "gender": "female",
+    "email": "guiying90@example.org",
+    "phone": "18980107444",
+    "username": "yong91",
+    "password": "Iil^JCSl&$0I",
+    "birthDate": "1922-05-07",
+    "bloodGroup": "O-",
+    "height": 153.95,
+    "weight": 95.51,
+    "eyeColor": "Gray"
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTgyMzc4NzYsImV4cCI6MTc5ODIzOTY3Nn0.mJs8sdRVJrdmQZKj_RWWoWJ_iHHeGPHud3XwwUntNmw"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/products/add",
+  "params": null,
+  "body": {
+    "title": "Test Product 如果",
+    "description": "能够因为介绍介绍系列深圳准备中文中国重要如何.",
+    "category": "groceries",
+    "price": 564.7,
+    "discountPercentage": 0.01,
+    "rating": 4.61,
+    "stock": 88,
+    "tags": [
+      "文化",
+      "部分",
+      "能力"
+    ],
+    "brand": "惠派国际公司传媒有限公司",
+    "sku": "EPZVL45T"
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTgyMzc4NzYsImV4cCI6MTc5ODIzOTY3Nn0.mJs8sdRVJrdmQZKj_RWWoWJ_iHHeGPHud3XwwUntNmw"
+  }
+}

@@ -1,0 +1,8 @@
+DEBUG    dummyjson_test:data_generator.py:120 生成帖子数据: userId=1
+INFO     dummyjson_test:base_api.py:86 POST /posts/add
+INFO     dummyjson_test:http_client.py:108 [POST] https://dummyjson.com/posts/add | attempt=1/3
+DEBUG    dummyjson_test:http_client.py:112 请求体: {'title': '来自如此正在全国安全能力主要感觉只要.', 'body': '因此发展质量关于其中自己其实.电影孩子今天状态研究语言.以下以后以及.活动浏览产品对于发生网上中国.', 'userId': 1, 'tags': ['文件', '不要', '客户'], 'reactions': {'likes': 449, 'dislikes': 44}}
+DEBUG    urllib3.connectionpool:connectionpool.py:550 https://dummyjson.com:443 "POST /posts/add HTTP/1.1" 201 315
+INFO     dummyjson_test:http_client.py:125 响应状态码: 201 | 耗时: 0.120s
+INFO     dummyjson_test:assertions.py:24 断言通过: id 非空
+INFO     dummyjson_test:assertions.py:18 断言通过: userId=1

@@ -1,0 +1,23 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/posts/add",
+  "params": null,
+  "body": {
+    "title": "来自如此正在全国安全能力主要感觉只要.",
+    "body": "因此发展质量关于其中自己其实.电影孩子今天状态研究语言.以下以后以及.活动浏览产品对于发生网上中国.",
+    "userId": 1,
+    "tags": [
+      "文件",
+      "不要",
+      "客户"
+    ],
+    "reactions": {
+      "likes": 449,
+      "dislikes": 44
+    }
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTgyMzc4NzYsImV4cCI6MTc5ODIzOTY3Nn0.mJs8sdRVJrdmQZKj_RWWoWJ_iHHeGPHud3XwwUntNmw"
+  }
+}

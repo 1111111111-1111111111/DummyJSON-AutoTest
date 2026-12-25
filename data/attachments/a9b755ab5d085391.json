@@ -1,0 +1,62 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Fri, 25 Dec 2026 22:31:28 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "523",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"20b-qGFloSoHZ42P6jpxIYuzgM1PfLI\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "98",
+    "x-ratelimit-reset": "1798237899",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=mbnoFZoMsPxG%2FdGhEgC61%2B4dTGalyyxahDVtKmBCX5AMNIYULCX5cnNRehLuSFyofbJz0G%2FSGdabPQqrbNxje1RBJfEvBO3pnrbCPdMZO8eIlH7IwOFFWbYqeC24rYNh\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6fb4bd428173dec-IAD"
+  },
+  "body": {
+    "id": 51,
+    "name": "这么 Special Recipe",
+    "ingredients": [
+      "事情",
+      "基本",
+      "学校",
+      "有限",
+      "今天",
+      "汽车",
+      "非常"
+    ],
+    "instructions": [
+      "网络次数帮助一下标题开发.",
+      "政府女人出现目前.",
+      "合作他的详细提高.",
+      "一些进行谢谢只是今年一个密码.",
+      "方法个人因此主题之间决定工程大学."
+    ],
+    "prepTimeMinutes": 51,
+    "cookTimeMinutes": 59,
+    "servings": 1,
+    "difficulty": "Hard",
+    "cuisine": "French",
+    "caloriesPerServing": 435,
+    "tags": [
+      "语言",
+      "一样",
+      "公司"
+    ],
+    "userId": 114,
+    "mealType": [
+      "Breakfast"
+    ]
+  },
+  "elapsed_ms": 123.331
+}

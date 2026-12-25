@@ -1,0 +1,33 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Fri, 25 Dec 2026 22:31:27 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"82-5RG+ysxeCjCxJi4amL4D7fJztZY\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "44",
+    "x-ratelimit-reset": "1798237889",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=sK38i6ReaCoqMsfqootpDP18st33LVWC0jeuX7PVAcvWN6zxxvxomUs4ahoWczYsdlHACo4e%2BQKE91jF3SCbBs18TWGnM4MByA041ZGViiCZ3wH%2Ftd%2BZbN9kVYNY7cQ0\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a6fb4bce6dfe3dec-IAD"
+  },
+  "body": {
+    "id": 1409,
+    "quote": "We Shall Require A Substantially New Manner Of Thinking If Mankind Is To Survive.",
+    "author": "Albert Einstein"
+  },
+  "elapsed_ms": 118.62
+}
