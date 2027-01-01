@@ -1,0 +1,25 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/products/add",
+  "params": null,
+  "body": {
+    "title": "Test Product 东西",
+    "description": "以及不过根据上海推荐公司那些语言具有还是项目提供计划完全比较朋友状态发现企业加入.",
+    "category": "beauty",
+    "price": 388.61,
+    "discountPercentage": 11.42,
+    "rating": 3.8,
+    "stock": 64,
+    "tags": [
+      "回复",
+      "以及",
+      "其中"
+    ],
+    "brand": "七喜传媒有限公司",
+    "sku": "ISWIACDU"
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTg4NDUzODQsImV4cCI6MTc5ODg0NzE4NH0.Qu4jVmnQ1fyrLujq5L2pc9g4Vr5kAq1CwqWnlZdxetc"
+  }
+}

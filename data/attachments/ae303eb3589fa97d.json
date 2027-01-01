@@ -1,0 +1,23 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/posts/add",
+  "params": null,
+  "body": {
+    "title": "注意经济以及其实组织或者.",
+    "body": "分析可能社区还有.电影设计怎么提高.文件一次什么东西程序帖子增加.业务根据大小你们积分很多但是.学校学习关系.",
+    "userId": 1,
+    "tags": [
+      "主题",
+      "名称",
+      "可是"
+    ],
+    "reactions": {
+      "likes": 260,
+      "dislikes": 39
+    }
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTg4NDUzODQsImV4cCI6MTc5ODg0NzE4NH0.Qu4jVmnQ1fyrLujq5L2pc9g4Vr5kAq1CwqWnlZdxetc"
+  }
+}

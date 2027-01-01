@@ -1,0 +1,57 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Fri, 01 Jan 2027 23:16:26 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "604",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"25c-Hwar6sbvIQ6Pp4jptTUe5DaVbTU\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "73",
+    "x-ratelimit-reset": "1798845392",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=hQA9s271YeeN2jVyyz7VKohwf1ZV%2F4Gat%2BRcFGqzd3RbBNqT5bEGqQ30k5Ab304Zcsb98fxJXjz8EkCBEpuaRQeAKavwaEozDHtY1vnymLUGu%2BtPqkwynkp4ovFgIM6M\"}]}",
+    "Server": "cloudflare",
+    "CF-RAY": "a7353b4e3bfcbd1b-ATL"
+  },
+  "body": {
+    "id": 209,
+    "products": [
+      {
+        "id": 118,
+        "title": "Attitude Super Leaves Hand Soap",
+        "price": 8.99,
+        "quantity": 10,
+        "total": 89.9,
+        "discountPercentage": 18.49,
+        "discountedPrice": 73,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/thumbnail.webp"
+      },
+      {
+        "id": 182,
+        "title": "Green Crystal Earring",
+        "price": 29.99,
+        "quantity": 8,
+        "total": 239.92,
+        "discountPercentage": 15.24,
+        "discountedPrice": 203,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/thumbnail.webp"
+      }
+    ],
+    "total": 329.82,
+    "discountedTotal": 276,
+    "userId": 1,
+    "totalProducts": 2,
+    "totalQuantity": 18
+  },
+  "elapsed_ms": 132.053
+}

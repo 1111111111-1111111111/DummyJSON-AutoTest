@@ -1,0 +1,33 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Fri, 01 Jan 2027 23:16:34 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"62-GCj1LmSVc4sAE2+fDb8lxV8jq9U\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "80",
+    "x-ratelimit-reset": "1798845402",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=YYTYxw9D34aO75WKPw0sMPtRJHZhlPTUEPSVXBXKbeZL2xzjnSAH3D01O%2B4DvdCOb04oncR5Cwky%2FlPmWe25GxT93s2EbIxz1npitlbe3%2FYpnVSqmPWkXMI4JxT9RGt7\"}]}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a7353b83ab07bd1b-ATL"
+  },
+  "body": {
+    "id": 138,
+    "quote": "I Dream Of An Africa Which Is In Peace With Itself.",
+    "author": "Nelson Mandela"
+  },
+  "elapsed_ms": 132.452
+}

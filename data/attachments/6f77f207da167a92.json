@@ -1,0 +1,68 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Fri, 01 Jan 2027 23:16:29 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"1be-kbZNgaVKQDTrR3CLtI9IPiFButs\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "49",
+    "x-ratelimit-reset": "1798845392",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=mOGRazC%2F2jrKDR7942vFPg%2FstdfW6zGxhphhg217UHoQwzJ%2BDh8E%2BkR5SOv0x1IsRfPGsfngARKkrj%2F85oVs7r2O4TfG0jXVOsGrgD7lPBRFciP97eN7qMtOHByQRp%2B9\"}]}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a7353b61fcd2bd1b-ATL"
+  },
+  "body": {
+    "comments": [
+      {
+        "id": 93,
+        "body": "These are fabulous ideas!",
+        "postId": 1,
+        "likes": 7,
+        "user": {
+          "id": 190,
+          "username": "leahw",
+          "fullName": "Leah Gutierrez"
+        }
+      },
+      {
+        "id": 107,
+        "body": "You are a symbol of beauty.",
+        "postId": 1,
+        "likes": 7,
+        "user": {
+          "id": 131,
+          "username": "jacksonm",
+          "fullName": "Jackson Morales"
+        }
+      },
+      {
+        "id": 209,
+        "body": "Your eyes are like stars.",
+        "postId": 1,
+        "likes": 10,
+        "user": {
+          "id": 95,
+          "username": "miless",
+          "fullName": "Miles Stevenson"
+        }
+      }
+    ],
+    "total": 3,
+    "skip": 0,
+    "limit": 3
+  },
+  "elapsed_ms": 134.303
+}

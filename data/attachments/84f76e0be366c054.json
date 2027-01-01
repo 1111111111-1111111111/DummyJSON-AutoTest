@@ -1,0 +1,60 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Fri, 01 Jan 2027 23:16:39 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"15c-FzLmxc/MKyojd091ohMJRVG4Yq0\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "44",
+    "x-ratelimit-reset": "1798845402",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ef3HG0aZ%2Br0rJ6DYi0xQNWCh%2BF%2Fs%2FRtLltJUu2oQ2x8IkiYz2CclP%2FKlGoWYGtzJttygMXNg7NTox9Oci%2BUXqWWg5ISKrJwZt8ZHs%2B10YcecyGlrWCCELyIlaF2pj%2FO7\"}]}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a7353ba29962bd1b-ATL"
+  },
+  "body": {
+    "todos": [
+      {
+        "id": 1,
+        "todo": "Do something nice for someone you care about",
+        "completed": false
+      },
+      {
+        "id": 2,
+        "todo": "Memorize a poem",
+        "completed": true
+      },
+      {
+        "id": 3,
+        "todo": "Watch a classic movie",
+        "completed": true
+      },
+      {
+        "id": 4,
+        "todo": "Watch a documentary",
+        "completed": false
+      },
+      {
+        "id": 5,
+        "todo": "Invest in cryptocurrency",
+        "completed": false
+      }
+    ],
+    "total": 254,
+    "skip": 0,
+    "limit": 5
+  },
+  "elapsed_ms": 132.375
+}

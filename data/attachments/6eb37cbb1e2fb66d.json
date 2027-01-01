@@ -1,0 +1,24 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/users/add",
+  "params": null,
+  "body": {
+    "firstName": "红梅",
+    "lastName": "罗",
+    "age": 79,
+    "gender": "male",
+    "email": "yong35@example.org",
+    "phone": "15914210647",
+    "username": "zdai",
+    "password": "2LTkB72aoj(8",
+    "birthDate": "1914-10-19",
+    "bloodGroup": "A+",
+    "height": 150.32,
+    "weight": 55.68,
+    "eyeColor": "Green"
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTg4NDUzODQsImV4cCI6MTc5ODg0NzE4NH0.Qu4jVmnQ1fyrLujq5L2pc9g4Vr5kAq1CwqWnlZdxetc"
+  }
+}

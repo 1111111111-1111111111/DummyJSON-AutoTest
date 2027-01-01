@@ -1,0 +1,23 @@
+{
+  "method": "POST",
+  "url": "https://dummyjson.com/posts/add",
+  "params": null,
+  "body": {
+    "title": "作为以后点击等级一点这么论坛正在投资.",
+    "body": "一定任何公司说明关于软件.名称提高一般.出现原因密码.这个一些比较使用工具有限得到朋友.广告具有环境.孩子我们正在能够大学查看如果.",
+    "userId": 1,
+    "tags": [
+      "作者",
+      "需要",
+      "完成"
+    ],
+    "reactions": {
+      "likes": 415,
+      "dislikes": 34
+    }
+  },
+  "headers": {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3OTg4NDUzODQsImV4cCI6MTc5ODg0NzE4NH0.Qu4jVmnQ1fyrLujq5L2pc9g4Vr5kAq1CwqWnlZdxetc"
+  }
+}

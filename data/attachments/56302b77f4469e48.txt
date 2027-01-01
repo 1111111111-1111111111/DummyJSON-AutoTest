@@ -1,0 +1,21 @@
+DEBUG    dummyjson_test:data_generator.py:62 生成产品数据: Test Product 管理
+INFO     dummyjson_test:http_client.py:108 [POST] https://dummyjson.com/products/add | attempt=1/3
+DEBUG    dummyjson_test:http_client.py:112 请求体: {'title': 'Test Product 管理', 'description': '专业中心你们规定地方网站品牌可以系列一下应该信息不断等级您的还有生产.', 'category': 'fragrances', 'price': 547.43, 'discountPercentage': 28.39, 'rating': 4.89, 'stock': 63, 'tags': ['新闻', '以上', '部分'], 'brand': '商软冠联科技有限公司', 'sku': 'OF2EPF5X'}
+DEBUG    urllib3.connectionpool:connectionpool.py:550 https://dummyjson.com:443 "POST /products/add HTTP/1.1" 201 292
+INFO     dummyjson_test:http_client.py:125 响应状态码: 201 | 耗时: 0.133s
+INFO     dummyjson_test:keyword_actions.py:154 提取字段: id=195
+INFO     dummyjson_test:keyword_actions.py:106 字段值验证通过: title=Test Product 管理
+INFO     dummyjson_test:http_client.py:108 [GET] https://dummyjson.com/products/1 | attempt=1/3
+DEBUG    urllib3.connectionpool:connectionpool.py:550 https://dummyjson.com:443 "GET /products/1 HTTP/1.1" 200 None
+INFO     dummyjson_test:http_client.py:125 响应状态码: 200 | 耗时: 0.013s
+INFO     dummyjson_test:keyword_actions.py:106 字段值验证通过: id=1
+INFO     dummyjson_test:keyword_actions.py:103 字段非空验证通过: title
+INFO     dummyjson_test:http_client.py:108 [PUT] https://dummyjson.com/products/1 | attempt=1/3
+DEBUG    dummyjson_test:http_client.py:112 请求体: {'title': 'Updated Title'}
+DEBUG    urllib3.connectionpool:connectionpool.py:550 https://dummyjson.com:443 "PUT /products/1 HTTP/1.1" 200 None
+INFO     dummyjson_test:http_client.py:125 响应状态码: 200 | 耗时: 0.132s
+INFO     dummyjson_test:keyword_actions.py:106 字段值验证通过: title=Updated Title
+INFO     dummyjson_test:http_client.py:108 [DELETE] https://dummyjson.com/products/1 | attempt=1/3
+DEBUG    urllib3.connectionpool:connectionpool.py:550 https://dummyjson.com:443 "DELETE /products/1 HTTP/1.1" 200 None
+INFO     dummyjson_test:http_client.py:125 响应状态码: 200 | 耗时: 0.134s
+INFO     dummyjson_test:keyword_actions.py:106 字段值验证通过: isDeleted=True

@@ -1,0 +1,57 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Fri, 01 Jan 2027 23:16:25 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "557",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"22d-vVuRGJnOi8J61Uku/lgNRLb9hjc\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "80",
+    "x-ratelimit-reset": "1798845392",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Z6t%2BgynqUDtt04kWo%2FMUpNOyVzqAbFYcmhrw9CABe96zKr1HmvNDa7GC3jNbjIr3oGGS32PJy3rYxfljyqz2NCyiziB3S0%2B%2FdOX220m%2Bq9kcDJZ%2FykHPwyI2UHGWkbPM\"}]}",
+    "Server": "cloudflare",
+    "CF-RAY": "a7353b47bea3bd1b-ATL"
+  },
+  "body": {
+    "id": 209,
+    "products": [
+      {
+        "id": 176,
+        "title": "Women Handbag Black",
+        "price": 59.99,
+        "quantity": 10,
+        "total": 599.9,
+        "discountPercentage": 11.63,
+        "discountedPrice": 530,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/thumbnail.webp"
+      },
+      {
+        "id": 34,
+        "title": "Nescafe Coffee",
+        "price": 7.99,
+        "quantity": 1,
+        "total": 7.99,
+        "discountPercentage": 1.59,
+        "discountedPrice": 8,
+        "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/thumbnail.webp"
+      }
+    ],
+    "total": 607.89,
+    "discountedTotal": 538,
+    "userId": 1,
+    "totalProducts": 2,
+    "totalQuantity": 11
+  },
+  "elapsed_ms": 134.991
+}

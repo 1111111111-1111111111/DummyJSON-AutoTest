@@ -1,0 +1,38 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Fri, 01 Jan 2027 23:16:32 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "299",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"12b-i5kHRO13Zlh+wvVlXldj5SpxcJA\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "93",
+    "x-ratelimit-reset": "1798845402",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=2HO1uXjQy39RnBlQ1jdT392BA4rdAi2sPOrvJ5OZVnTyHfdWQOnTgdrurjFTbgGOP66ecnZw8gQrONEWyO%2BljzYxV02kiea%2Bnqlvl6Tb0n9rSgZ0rmk%2F%2BXgKFbjxNvM1\"}]}",
+    "Server": "cloudflare",
+    "CF-RAY": "a7353b73fc97bd1b-ATL"
+  },
+  "body": {
+    "id": 195,
+    "title": "Test Product 东西",
+    "price": 388.61,
+    "discountPercentage": 11.42,
+    "stock": 64,
+    "rating": 3.8,
+    "description": "以及不过根据上海推荐公司那些语言具有还是项目提供计划完全比较朋友状态发现企业加入.",
+    "brand": "七喜传媒有限公司",
+    "category": "beauty"
+  },
+  "elapsed_ms": 132.863
+}

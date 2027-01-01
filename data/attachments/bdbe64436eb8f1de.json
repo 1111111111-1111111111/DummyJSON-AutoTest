@@ -1,0 +1,33 @@
+{
+  "status_code": 200,
+  "headers": {
+    "Date": "Fri, 01 Jan 2027 23:16:03 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"8a-4DhpHl7YN/U+k30xHWDzhMqXwTo\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "90",
+    "x-ratelimit-reset": "1798845368",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wFhA6DJjq1bYWfP2vdi4zmZ4ahPxAH4HmvFiIdNHuPmQTpBEsry59yn3eR2ihcPNGF8rpP1xUSjPA29BiHx5WYvydIB1pba4F5U8kNSbQ3tJOaUn8x8C0cVYRPre6%2BIL\"}]}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a7353ac19e7386a8-ATL"
+  },
+  "body": {
+    "id": 1010,
+    "quote": "Nations Are Born In The Hearts Of Poets, They Prosper And Die In The Hands Of Politicians.",
+    "author": "Muhammad Iqbal"
+  },
+  "elapsed_ms": 36.07599999999999
+}

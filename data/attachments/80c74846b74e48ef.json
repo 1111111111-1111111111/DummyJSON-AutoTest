@@ -1,0 +1,38 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Fri, 01 Jan 2027 23:16:33 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "292",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"124-aLfm1x5cAx8vml/AxvfPBgwvVaQ\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "86",
+    "x-ratelimit-reset": "1798845402",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5YJlU64DhC286kLWmo06mR8WXaUH6tQjaDs6N1ezkxQLU%2FHnpK0o58H%2BToAbRTTnQUfCICuTp2kiDIA%2FQqQqF7J1nsE70cYA%2F%2BPgUyoxaC2PG8iouknG6%2F5h%2F4CwEyaX\"}]}",
+    "Server": "cloudflare",
+    "CF-RAY": "a7353b7d2d61bd1b-ATL"
+  },
+  "body": {
+    "id": 195,
+    "title": "Test Product 管理",
+    "price": 547.43,
+    "discountPercentage": 28.39,
+    "stock": 63,
+    "rating": 4.89,
+    "description": "专业中心你们规定地方网站品牌可以系列一下应该信息不断等级您的还有生产.",
+    "brand": "商软冠联科技有限公司",
+    "category": "fragrances"
+  },
+  "elapsed_ms": 132.521
+}

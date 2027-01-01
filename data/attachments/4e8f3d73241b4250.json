@@ -1,0 +1,58 @@
+{
+  "status_code": 201,
+  "headers": {
+    "Date": "Fri, 01 Jan 2027 23:16:36 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "400",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "etag": "W/\"190-iHK9+O6Lt4QQAIXBY5enImSYPi0\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "65",
+    "x-ratelimit-reset": "1798845402",
+    "x-xss-protection": "1; mode=block",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=YeAW%2B8AyFP1%2Bli%2BVjbWlUtISl33CRs29qr%2BP3oYnNFtv%2Bryq6a%2FVK7pbxCdL0rfPJ1GlieQ90bwUINUWqrhrh9VAupNf1uOdZvyqi2TyUrplIDB0%2FSrj88scSVSyahRx\"}]}",
+    "Server": "cloudflare",
+    "CF-RAY": "a7353b912855bd1b-ATL"
+  },
+  "body": {
+    "id": 51,
+    "name": "资源 Special Recipe",
+    "ingredients": [
+      "状态",
+      "一切",
+      "这是",
+      "很多",
+      "文化"
+    ],
+    "instructions": [
+      "不过有关文章新闻帖子准备.",
+      "但是一直登录系统.",
+      "联系出现设备."
+    ],
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 10,
+    "servings": 5,
+    "difficulty": "Hard",
+    "cuisine": "American",
+    "caloriesPerServing": 453,
+    "tags": [
+      "报告",
+      "日期",
+      "到了"
+    ],
+    "userId": 73,
+    "mealType": [
+      "Dessert"
+    ]
+  },
+  "elapsed_ms": 131.745
+}
